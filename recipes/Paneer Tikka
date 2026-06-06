@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paneer Tikka Recipe</title>
+  </head>
+  <body>
+    <h1>Paneer Tikka</h1>
+    <a href="../index.html">Home</a>
+    <img src="../Images/paneer-tikka.jpg" alt="Paneer Tikka Image" />
+    <br />
+    <h3>Description</h3>
+    <p>
+      <strong>Paneer tikka </strong>is an incredibly popular North Indian appetizer 
+      consisting of cubed paneer cheese, onions, and bell peppers. The ingredients are 
+      drenched in a spicy yogurt marinade and grilled until the edges get beautifully 
+      charred and smoky.
+    </p><br>
+    <p>
+      This dish originates from the ancient royal <strong>tandoori cooking style</strong> of 
+      the Indian subcontinent. It stands out as a premier vegetarian option that offers a 
+      wonderful contrast between the soft cheese interior and the crisp, spiced exterior shell.
+    </p><br>
+    <h3>Ingredients</h3>
+    <ul>
+        <li>Paneer cubes</li>
+        <li>Thick hung curd</li>
+        <li>Diced bell peppers</li>
+        <li>Diced onions</li>
+        <li>Ginger-garlic paste</li>
+        <li>Kashmiri chili powder</li>
+        <li>Garam masala</li>
+        <li>Lemon juice</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+        <li>Whisk: Combine hung curd, ginger-garlic paste, and warm spices in a large bowl.</li>
+        <li>Marinate: Toss paneer cubes and diced vegetables in the mixture for 45 minutes.</li>
+        <li>Skewer: Alternatingly thread paneer, peppers, and onions onto metal or wooden sticks.</li>
+        <li>Grill: Place skewers in a hot oven, air fryer, or grill pan.</li>
+        <li>Baste: Brush gently with melted butter or oil halfway through cooking.</li>
+        <li>Char: Roast until the paneer turns golden and the vegetable edges show char marks.</li>
+        <li>Serve: Sprinkle with tangy chaat masala and fresh coriander before serving.</li>
+    </ol>
+  </body>
+</html>

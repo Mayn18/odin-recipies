@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Beef Tacos Recipe</title>
+  </head>
+  <body>
+    <h1>Classic Beef Tacos</h1>
+    <a href="../index.html">Home</a>
+    <img src="../Images/beef-tacos.jpg" alt="Classic Beef Tacos Image" />
+    <br />
+    <h3>Description</h3>
+    <p>
+      <strong>Classic beef tacos </strong>are a worldwide favorite featuring seasoned ground 
+      beef served inside crisp taco shells. The dish delivers a perfect harmony of textures, 
+      combining savory, hot, seasoned meat with crisp toppings and refreshing sauces.
+    </p><br>
+    <p>
+      While deeply rooted in historic Mexican culinary traditions, this specific hard-shell 
+      version became a global phenomenon through <strong>Tex-Mex cuisine</strong>. It is 
+      the ultimate quick, customizable family meal perfect for weeknight dinners.
+    </p><br>
+    <h3>Ingredients</h3>
+    <ul>
+        <li>Ground beef</li>
+        <li>Taco seasoning blend</li>
+        <li>Hard taco shells</li>
+        <li>Shredded cheddar cheese</li>
+        <li>Chopped lettuce</li>
+        <li>Diced tomatoes</li>
+        <li>Sour cream</li>
+        <li>Salsa</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+        <li>Brown: Cook ground beef in a skillet over medium-high heat until no longer pink.</li>
+        <li>Drain: Carefully pour off any excess fat from the pan before seasoning.</li>
+        <li>Season: Stir in taco seasoning and a splash of water, simmering until thick.</li>
+        <li>Warm: Bake taco shells in the oven for 5 minutes to make them extra crunchy.</li>
+        <li>Fill: Spoon a generous portion of hot seasoned beef into the bottom of each shell.</li>
+        <li>Layer: Add cold toppings like lettuce, diced tomatoes, and shredded cheese.</li>
+        <li>Top: Finish with a dollop of fresh sour cream and your favorite salsa.</li>
+    </ol>
+  </body>
+</html>
